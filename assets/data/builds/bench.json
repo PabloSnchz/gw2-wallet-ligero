@@ -1,4 +1,4 @@
-{"version":1,"fetched":"2026-12-15","source":{"name":"Snow Crows","url":"https://snowcrows.com/en/benchmarks"},"about":"DPS medido por Snow Crows contra el golem de prueba (máximo y promedio de sus intentos). Es el techo ideal de la build: en una pelea real se hace menos.","fields":["path","prof","elite","damage","boon","difficulty","max","avg","log"],"rows":[
+{"version":1,"fetched":"2026-12-21","source":{"name":"Snow Crows","url":"https://snowcrows.com/en/benchmarks"},"about":"DPS medido por Snow Crows contra el golem de prueba (máximo y promedio de sus intentos). Es el techo ideal de la build: en una pelea real se hace menos.","fields":["path","prof","elite","damage","boon","difficulty","max","avg","log"],"rows":[
 ["guardian/power-willbender-spear-greatsword",1,65,"power","",4,45218,44600,"sTrJ-20261119-025414_golem"],
 ["thief/condition-antiquary-dagger-only",5,77,"condition","",3,45092,45050,"qmp1-20261210-205419_golem"],
 ["elementalist/condition-weaver-pistol-dagger",6,56,"condition","",3,44858,44500,"7duB-20261119-031057_golem"],
@@ -17,7 +17,6 @@
 ["thief/power-antiquary-spear-axe-pistol",5,77,"power","",5,43933,43900,"Vgit-20261119-161253_golem"],
 ["revenant/power-conduit-greatsword-sword-sword",9,79,"power","",4,43912,43500,"7T0S-20261111-235040_golem"],
 ["thief/power-antiquary-staff-dagger-pistol",5,77,"power","",4,43455,43400,"Yog9-20261111-195837_golem"],
-["revenant/power-vindicator-greatsword-sword-sword",9,69,"power","",2,43452,43100,"1GdL-20261117-202257_golem"],
 ["elementalist/power-tempest-dagger-dagger",6,48,"power","",1,43341,43000,"qcVE-20260716-164252_golem"],
 ["guardian/power-dragonhunter-virtues-spear-greatsword",1,27,"power","",2,43335,43000,"6uLP-43335spdh_golem"],
 ["engineer/condition-holosmith-pistol-pistol",3,57,"condition","",5,43198,42700,"8ZtT-20260422-153010_golem"],
@@ -45,6 +44,7 @@
 ["elementalist/power-tempest-hammer",6,48,"power","",3,42460,42100,"wmOo-20260715-204042_golem"],
 ["warrior/condition-bladesworn-sword-pistol",2,68,"condition","",3,42410,41900,"59NS-20260805-195822_golem"],
 ["guardian/power-luminary-spear-greatsword",1,81,"power","",3,42362,42000,"PpK8-20261121-214349_golem"],
+["warrior/condition-bladesworn-longbow",2,68,"condition","",3,42325,41900,"0H9r-20261203-224445_golem"],
 ["elementalist/power-tempest-spear",6,48,"power","",3,42280,41800,"JONT-20260715-233457_golem"],
 ["revenant/power-conduit-staff-sword-sword",9,79,"power","",3,42279,41800,"CXZN-20261208-150258_golem"],
 ["warrior/power-paragon-sword-axe-dagger-mace",2,74,"power","",2,42265,42000,"zb7j-20260717-183814_golem"],
@@ -101,9 +101,9 @@
 ["thief/power-quickness-deadeye-rifle-dagger-pistol",5,58,"power","quickness",3,39289,39000,"qjuf-20261117-162446_golem"],
 ["ranger/condition-alacrity-druid-dagger-torch-axe-dagger",4,5,"condition","alacrity",3,39028,38300,"Rrzv-20260717-142232_golem"],
 ["elementalist/condition-catalyst-pistol-dagger",6,67,"condition","",5,38625,38000,"Q2mp-20260416-234551_golem"],
-["elementalist/condition-alacrity-evoker-pistol-warhorn",6,80,"condition","alacrity",4,38537,38000,"TBK6-20260603-102925_golem"],
 ["engineer/condition-mechanist-no-kit-spear",3,70,"condition","",1,38365,38000,"Xy1L-20260530-162503_golem"],
 ["thief/power-alacrity-antiquary-spear-axe-pistol",5,77,"power","alacrity",5,38234,38200,"kxdx-20261125-030159_golem"],
+["guardian/power-alacrity-willbender-rv-greatsword-spear",1,65,"power","alacrity",4,38078,37500,"MErF-20261211-190004_golem"],
 ["thief/power-quickness-deadeye-dagger-only",5,58,"power","quickness",2,38039,37600,"Vsun-20260727-172217_golem"],
 ["warrior/condition-alacrity-bladesworn-sword-pistol",2,68,"condition","alacrity",3,37720,37000,"ZlP8-20260805-205217_golem"],
 ["revenant/power-quickness-conduit-staff-sword-sword",9,79,"power","quickness",3,37575,37000,"D80D-20261110-232732_golem"],
